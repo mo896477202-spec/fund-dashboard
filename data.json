@@ -1,9 +1,9 @@
 {
-  "update_time": "2026-12-24 16:59:19",
+  "update_time": "2026-12-25 17:01:12",
   "summary": {
-    "total_value": 2668.2,
-    "daily_change": 25.98,
-    "daily_change_percent": 0.97,
+    "total_value": 2666.9,
+    "daily_change": -1.36,
+    "daily_change_percent": -0.05,
     "total_return": 0,
     "total_return_percent": 0,
     "fund_count": 3,
@@ -15,16 +15,12 @@
       "code": "021031",
       "name": "天弘中证红利低波100联接C",
       "type": "otc",
-      "net_value": 1.4933,
-      "acc_net_value": 1.4933,
-      "daily_change_percent": 0.23,
-      "week_change": -0.33,
-      "month_change": 11.68,
+      "net_value": 1.4923,
+      "acc_net_value": 1.4923,
+      "daily_change_percent": -0.07,
+      "week_change": -1.71,
+      "month_change": 11.01,
       "nav_history": [
-        {
-          "date": "529",
-          "value": 1.4821
-        },
         {
           "date": "530",
           "value": 1.553
@@ -500,6 +496,10 @@
         {
           "date": "648",
           "value": 1.4933
+        },
+        {
+          "date": "649",
+          "value": 1.4923
         }
       ]
     },
@@ -507,16 +507,12 @@
       "code": "012349",
       "name": "天弘中证光伏产业指数C",
       "type": "otc",
-      "net_value": 0.4851,
-      "acc_net_value": 0.4851,
-      "daily_change_percent": 0.68,
-      "week_change": 1.61,
-      "month_change": 3.5,
+      "net_value": 0.4847,
+      "acc_net_value": 0.4847,
+      "daily_change_percent": -0.08,
+      "week_change": 1.64,
+      "month_change": 6.04,
       "nav_history": [
-        {
-          "date": "1205",
-          "value": 0.6037
-        },
         {
           "date": "1206",
           "value": 0.6091
@@ -992,6 +988,10 @@
         {
           "date": "1324",
           "value": 0.4851
+        },
+        {
+          "date": "1325",
+          "value": 0.4847
         }
       ]
     },
@@ -999,16 +999,12 @@
       "code": "006328",
       "name": "易方达中概互联网ETF联接C",
       "type": "otc",
-      "net_value": 0.6898,
-      "acc_net_value": 0.6898,
-      "daily_change_percent": 2.79,
-      "week_change": 3.0,
-      "month_change": 3.02,
+      "net_value": 0.6899,
+      "acc_net_value": 0.6899,
+      "daily_change_percent": 0.01,
+      "week_change": 3.54,
+      "month_change": 4.25,
       "nav_history": [
-        {
-          "date": "1787",
-          "value": 0.7617
-        },
         {
           "date": "1788",
           "value": 0.7696
@@ -1484,6 +1480,10 @@
         {
           "date": "1906",
           "value": 0.6898
+        },
+        {
+          "date": "1907",
+          "value": 0.6899
         }
       ]
     }
